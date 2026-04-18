@@ -1,0 +1,13 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(python3 -c \"import json; data = json.load\\(open\\('/Users/sahanweerakkody/Downloads/travel_mas/knowledge_base/docs/sri_lanka_knowledge_base.json'\\)\\); print\\(f'Total locations: {len\\(data\\)}'\\); print\\(f'Sample location keys: {list\\(data[0].keys\\(\\)\\) if data else []}'\\)\")",
+      "Bash(python -c ' *)",
+      "Bash(python3 -c ' *)",
+      "Bash(python3 -m pip list)",
+      "Bash(python3 -m compileall -q travion tests main.py)",
+      "Bash(echo \"---EXIT: $?---\")",
+      "Bash(xargs -n1 basename)"
+    ]
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "destination": "Sri Lanka — Cultural Triangle & Hill Country",
+  "travel_dates": {
+    "start": "2026-06-12",
+    "end": "2026-06-20"
+  },
+  "budget_usd": 1500,
+  "group_size": 2,
+  "home_country": "United Kingdom",
+  "preferences": ["culture", "nature", "tea plantations", "ancient ruins", "vegetarian food"],
+  "interest_regions": ["Kandy", "Sigiriya", "Ella", "Nuwara Eliya", "Galle"]
+}
